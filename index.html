@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Password Strength Checker</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Password Strength Checker</h1>
+
+    <div class="input-section">
+      <input id="password" type="password" placeholder="Enter your password" />
+      <div class="buttons">
+        <button id="toggle" type="button">Show</button>
+        <button id="copy" type="button">Copy</button>
+      </div>
+    </div>
+
+    <div class="strength">
+      <div id="strength-bar"></div>
+    </div>
+
+    <p id="strength-text">Start typing to check your password strength...</p>
+    <p id="hint-text" class="hint"></p>
+  </main>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
